@@ -1,114 +1,151 @@
-<h1 align="center"><b>Hola! Soy Darío López </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
-<h3 align="center">Desarrollador Full Stack | Next.js · React · TypeScript · Python · IA aplicada</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8b5cf6&height=190&section=header&text=Dar%C3%ADo%20L%C3%B3pez&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20IA%20aplicada&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Darío López · Full Stack Developer" />
 
 <p align="center">
-  <a href="https://dariolopez.dev" target="_blank">
-    <img src="https://img.shields.io/badge/-dariolopez.dev-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="dariolopez.dev" />
+  <a href="https://dariolopez.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Supabase;B%C3%BAsqueda+sem%C3%A1ntica+con+embeddings+y+LLMs;Python+%C2%B7+FastAPI+%C2%B7+Kafka+%C2%B7+Airflow;Del+prototipo+a+producci%C3%B3n" alt="Next.js · React · TypeScript · Supabase" />
   </a>
-  <a href="https://www.linkedin.com/in/darío-lópez-garrido-7b835530a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:aodariolopez@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://wa.me/34722653127" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
+</p>
+
+<p align="center">
+  <a href="https://dariolopez.dev"><img src="https://img.shields.io/badge/Portfolio-dariolopez.dev-1f6feb?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/darío-lópez-garrido-7b835530a/"><img src="https://img.shields.io/badge/LinkedIn-Darío_López-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:aodariolopez@gmail.com"><img src="https://img.shields.io/badge/Email-aodariolopez@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/34722653127"><img src="https://img.shields.io/badge/WhatsApp-Escríbeme-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <img src="https://img.shields.io/badge/📍_Valencia-España-30363d?style=flat-square" alt="Valencia, España" />
 </p>
 
 ---
 
-### 👨‍💻 Sobre mí
+### `$ whoami`
 
-* 💼 Desarrollador **Full Stack** en **Lienzzo**, donde construyo aplicaciones web de principio a fin con **Next.js, TypeScript y Supabase** y las despliego yo mismo en producción.
-* 🤖 Especializado en **Inteligencia Artificial y Big Data**: he integrado **búsqueda semántica con embeddings**, LLMs y agentes en proyectos reales, y entrenado mis propios modelos con TensorFlow y Keras.
-* 🎓 Técnico Superior en **Desarrollo de Aplicaciones Web (DAW)** y Curso de Especialización en **IA y Big Data** (CIPFP Mislata).
-* ⚡ Uso a diario **Claude Code** con mis propias skills, subagentes y servidores MCP para programar, depurar y automatizar.
+```yaml
+nombre:      Darío López Garrido
+rol:         Desarrollador Full Stack @ Lienzzo
+ubicación:   Valencia, España
+formación:
+  - Técnico Superior en Desarrollo de Aplicaciones Web (DAW)
+  - Curso de Especialización en IA y Big Data · CIPFP Mislata
+ahora_mismo: buscador semántico con embeddings, LLMs y control de gasto de IA
+workflow:    Claude Code a diario, con skills, subagentes y servidores MCP
+```
 
 ### 💼 Experiencia
 
-* **Desarrollador Full Stack | Lienzzo** *(jul. 2026 – actualidad)* Buscador semántico con IA desarrollado de principio a fin: panel para subir documentos y vídeos, embeddings en una base de datos vectorial, modelos vía Vercel AI Gateway y control de costes. Aplicaciones con Next.js, Supabase, Better Auth y Stripe, y dos apps nativas publicadas en App Store y Google Play.
-* **Desarrollador Full Stack (freelance) | Netnify** *(dic. 2025 – jun. 2026)* Más de 5 webs para clientes reales, desde la toma de requisitos hasta el despliegue y el soporte, con Next.js, Astro y Vercel.
-* **Desarrollador Web | Metric Salad** *(mar. 2025 – sep. 2025)* Frontend con Angular y TypeScript: reestructuración de la web a partir de diseños en Figma y consumo de APIs REST.
+<table>
+  <tr>
+    <td width="32%" valign="top">
+      <b>🟣 Lienzzo</b><br />
+      <sub>Desarrollador Full Stack · jul. 2026 – hoy</sub>
+    </td>
+    <td valign="top">
+      Buscador semántico con IA de principio a fin: panel para subir documentos y vídeos, embeddings en base de datos vectorial, modelos vía Vercel AI Gateway y control de gasto. Aplicaciones con <b>Next.js, Supabase, Better Auth y Stripe</b>, y dos apps nativas publicadas en App Store y Google Play.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>🔵 Netnify</b><br />
+      <sub>Full Stack freelance · dic. 2025 – jun. 2026</sub>
+    </td>
+    <td valign="top">
+      Más de 5 webs para clientes reales, desde la toma de requisitos hasta el despliegue y el soporte, con <b>Next.js, Astro y Vercel</b>.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>🟠 Metric Salad</b><br />
+      <sub>Desarrollador Web · mar. – sep. 2025</sub>
+    </td>
+    <td valign="top">
+      Frontend con <b>Angular y TypeScript</b>: reestructuración de la web a partir de diseños en Figma y consumo de APIs REST.
+    </td>
+  </tr>
+</table>
 
 ### 🚀 Proyectos destacados
 
-| Proyecto | Qué hace | Stack | |
-| --- | --- | --- | --- |
-| **TriageIA** | Triaje de urgencias (Protocolo Manchester C1–C5) por texto o voz: un LLM extrae y justifica los síntomas y un modelo de ML predice la prioridad. 13 microservicios orquestados con Airflow. | Python · FastAPI · LLM · Whisper · scikit-learn · Airflow · Next.js | [Demo](https://triaje-urgencias.vercel.app) · [Código](https://github.com/dariolopez05/triaje-urgencias) |
-| **Pixelar Menores** | Detecta las caras de una imagen, estima si cada persona es menor y pixela solo a los menores. 11 servicios coordinados por Kafka y una demo que funciona entera en el navegador. | Python · YOLOv8 · TensorFlow · Kafka · ONNX · Docker | [Demo](https://face-privacy-pipeline.vercel.app) · [Código](https://github.com/dariolopez05/face-privacy-pipeline) |
-| **Cats vs Dogs** | Red neuronal convolucional entrenada desde cero que distingue perros y gatos en tiempo real con la cámara, sin servidor. | TensorFlow · Keras · TensorFlow.js | [Demo](https://cats-vs-dogs-ivory.vercel.app) · [Código](https://github.com/dariolopez05/cats_vs_dogs) |
-| **Cestiapp** | Producto SaaS propio: menú semanal y lista de la compra según presupuesto, gustos y alergias, con suscripción de pago. | Next.js · TypeScript · PostgreSQL (Neon) · Stripe | [Web](https://cestiapp.com) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🩺 TriageIA</h4>
+      Triaje de urgencias (Protocolo Manchester C1–C5) por texto o voz. Un LLM extrae y justifica los síntomas y un modelo de ML predice la prioridad. <b>13 microservicios</b> orquestados con Airflow.
+      <br /><br />
+      <code>Python</code> <code>FastAPI</code> <code>LLM</code> <code>Whisper</code> <code>scikit-learn</code> <code>Airflow</code> <code>Next.js</code>
+      <br /><br />
+      <a href="https://triaje-urgencias.vercel.app"><img src="https://img.shields.io/badge/▶_Demo-1f6feb?style=flat-square" alt="Demo" /></a>
+      <a href="https://github.com/dariolopez05/triaje-urgencias"><img src="https://img.shields.io/badge/Código-30363d?style=flat-square&logo=github&logoColor=white" alt="Código" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛡️ Pixelar Menores</h4>
+      Detecta las caras de una imagen, estima si cada persona es menor y pixela solo a los menores. <b>11 servicios</b> coordinados por Kafka y una demo que corre entera en el navegador.
+      <br /><br />
+      <code>Python</code> <code>YOLOv8</code> <code>TensorFlow</code> <code>Kafka</code> <code>ONNX</code> <code>Docker</code>
+      <br /><br />
+      <a href="https://face-privacy-pipeline.vercel.app"><img src="https://img.shields.io/badge/▶_Demo-1f6feb?style=flat-square" alt="Demo" /></a>
+      <a href="https://github.com/dariolopez05/face-privacy-pipeline"><img src="https://img.shields.io/badge/Código-30363d?style=flat-square&logo=github&logoColor=white" alt="Código" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🐾 Cats vs Dogs</h4>
+      Red neuronal convolucional entrenada desde cero que distingue perros y gatos en tiempo real con la cámara, sin servidor.
+      <br /><br />
+      <code>TensorFlow</code> <code>Keras</code> <code>TensorFlow.js</code>
+      <br /><br />
+      <a href="https://cats-vs-dogs-ivory.vercel.app"><img src="https://img.shields.io/badge/▶_Demo-1f6feb?style=flat-square" alt="Demo" /></a>
+      <a href="https://github.com/dariolopez05/cats_vs_dogs"><img src="https://img.shields.io/badge/Código-30363d?style=flat-square&logo=github&logoColor=white" alt="Código" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛒 Cestiapp</h4>
+      Producto SaaS propio: menú semanal y lista de la compra según presupuesto, gustos y alergias, con suscripción de pago.
+      <br /><br />
+      <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Neon</code> <code>Stripe</code>
+      <br /><br />
+      <a href="https://cestiapp.com"><img src="https://img.shields.io/badge/▶_Web-1f6feb?style=flat-square" alt="Web" /></a>
+    </td>
+  </tr>
+</table>
 
-### 🛠️ Stack Tecnológico
+### 🛠️ Stack
 
-**Lenguajes**
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+<table>
+  <tr>
+    <td width="22%"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,angular,astro,tailwind,html,css&theme=dark" alt="TypeScript, JavaScript, Next.js, React, Angular, Astro, Tailwind, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend y datos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,py,fastapi,php,supabase,postgres,mysql,kafka&theme=dark" alt="Node.js, Python, FastAPI, PHP, Supabase, PostgreSQL, MySQL, Kafka" /></td>
+  </tr>
+  <tr>
+    <td><b>IA y ML</b></td>
+    <td><img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" alt="TensorFlow, scikit-learn" /><br /><code>LLMs</code> <code>RAG</code> <code>Embeddings</code> <code>LangChain</code> <code>Vercel AI Gateway</code> <code>OpenRouter</code> <code>Airflow</code></td>
+  </tr>
+  <tr>
+    <td><b>Móvil</b></td>
+    <td><img src="https://skillicons.dev/icons?i=swift,kotlin&theme=dark" alt="Swift, Kotlin" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud y herramientas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vercel,aws,docker,git,github,linux,figma&theme=dark" alt="Vercel, AWS, Docker, Git, GitHub, Linux, Figma" /><br /><code>Claude Code</code> <code>MCP</code></td>
+  </tr>
+</table>
 
-**Frontend**
-<p align="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-</p>
-
-**Backend & Bases de Datos**
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" alt="Neon" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
-</p>
-
-**IA & Datos**
-<p align="left">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
-</p>
-
-**Cloud & Herramientas**
-<p align="left">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-</p>
-
-### 📊 Estadísticas de GitHub
+### 📊 Actividad
 
 <div align="center">
   <a href="https://github.com/dariolopez05">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dariolopez05&theme=dracula" alt="GitHub Profile Details" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dariolopez05&theme=github_dark" alt="Actividad en GitHub" width="90%" />
   </a>
 </div>
 
----
+<br />
 
 <p align="center">
-  <i>📫 ¿Hablamos? Contáctame a través de mi <a href="mailto:aodariolopez@gmail.com">correo</a>, vía LinkedIn o en mi portfolio.</i>
+  <i>¿Hablamos? Escríbeme por <a href="mailto:aodariolopez@gmail.com">correo</a>, <a href="https://www.linkedin.com/in/darío-lópez-garrido-7b835530a/">LinkedIn</a> o desde <a href="https://dariolopez.dev">mi portfolio</a>.</i>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dariolopez05&color=blue&style=flat" alt="Visitas al perfil" />
+  <img src="https://komarev.com/ghpvc/?username=dariolopez05&color=1f6feb&style=flat-square&label=visitas+al+perfil" alt="Visitas al perfil" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt="" />
