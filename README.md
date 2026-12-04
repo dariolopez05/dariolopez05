@@ -130,15 +130,7 @@ workflow:    Claude Code a diario, con skills, subagentes y servidores MCP
   </tr>
 </table>
 
-### 📊 Actividad
-
-<div align="center">
-  <a href="https://github.com/dariolopez05">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dariolopez05&theme=github_dark" alt="Actividad en GitHub" width="90%" />
-  </a>
-</div>
-
-<br />
+---
 
 <p align="center">
   <i>¿Hablamos? Escríbeme por <a href="mailto:aodariolopez@gmail.com">correo</a>, <a href="https://www.linkedin.com/in/darío-lópez-garrido-7b835530a/">LinkedIn</a> o desde <a href="https://dariolopez.dev">mi portfolio</a>.</i>
